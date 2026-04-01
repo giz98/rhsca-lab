@@ -17,5 +17,5 @@ Dieses Repository dokumentiert meinen 6-Monats-Lernpfad für RHCSA.
 
 ## Aktueller Stand
 - [x] Repo-Struktur erstellt
-- [ ] RHEL-VM fertig installiert
+- [X] RHEL-VM fertig installiert
 - [ ] Woche 1 gestartet
